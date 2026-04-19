@@ -29,6 +29,16 @@
           pkgs.cmake
           pkgs.ninja
           pkgs.python312
+
+          # C/C++ toolchain
+          pkgs.clang
+          pkgs.lldb
+          pkgs.binutils   # objdump, readelf, nm, ar, strip, strings, addr2line, etc.
+          pkgs.lld        # LLVM linker
+          pkgs.cscope     # source code navigation
+          pkgs.SDL2       # SDL2 development library
+          pkgs.pkg-config
+          pkgs.libevdev
         ];
 
         # Disable bashrc so pure shells don't crash
